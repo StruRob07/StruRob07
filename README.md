@@ -1,16 +1,23 @@
-## Hi there 👋
 
-<!--
-**StruRob07/StruRob07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi, I'm Struan Robertson
 
-Here are some ideas to get you started:
+Cyber Security & Digital Forensics student at Edinburgh Napier University with an interest in cybersecurity, digital forensics, networking and software development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Technical Areas
+
+Cyber Security
+Digital Forensics
+Information Security
+Computer Networking
+Linux
+SQL
+Java
+C
+Haskell
+Projects
+
+This profile contains coursework and academic projects completed during my studies at Edinburgh Napier University.
+
+Connect
+
+LinkedIn: https://www.linkedin.com/in/stru-rob/
